@@ -62,6 +62,21 @@ hardware-software integration.
 - Further integrate cloud data with historical visualization.
 - Develop a wearable prototype.
 
+## Selected Firmware Examples
+
+The following firmware examples demonstrate selected
+components developed and tested during this research.
+
+| Firmware | Description |
+| --- | --- |
+| [Physiological Sensor Monitoring](firmware-examples/SYE_Pico2W_Sensors_BLE_3Vitals.py) | Sensor integration, physiological data processing, and BLE transmission of heart rate, SpO2, and temperature measurements. |
+| [Abnormality Alert Testing](firmware-examples/SYE_Abnormality_Test.py) | Synthetic physiological data generation and BLE transmission for testing abnormal-measurement notifications. |
+| [Multi-Pet BLE Monitoring](firmware-examples/SYE_MultiPet_BLE.py) | Multi-sensor data acquisition and BLE communication for testing simultaneous monitoring capabilities. |
+
+These examples represent individual development milestones
+and experimental components rather than the complete
+integrated system.
+
 ## Research Goals
 
 - Explore hardware-software integration for physiological
@@ -76,7 +91,8 @@ hardware-software integration.
 
 ## Repository Notice
 
-This repository serves as a public research portfolio.
-Detailed implementation, unpublished experimental data,
-and proprietary research materials are not publicly available
-while the research is ongoing.
+This repository serves as a public research portfolio
+containing selected firmware examples and project documentation.
+The complete system implementation, sensitive configuration
+information, and unpublished experimental data are maintained
+privately while the research is ongoing.
